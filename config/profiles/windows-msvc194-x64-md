@@ -7,6 +7,7 @@ compiler=msvc
 compiler.version=194
 compiler.cppstd=20
 compiler.runtime=dynamic
+compiler.runtime_type=Release
 build_type=Release
 
 [options]
